@@ -1,0 +1,9 @@
+# Keep the validated standalone HTML byte-for-byte across Windows and Linux.
+atlas/index.html -text
+scripts/atlas-start.html text eol=lf
+scripts/atlas-start.css text eol=lf
+scripts/prepare-atlas.mjs text eol=lf
+*.sh text eol=lf
+*.png binary
+*.md text eol=lf
+public/*NOTICES.txt text eol=lf
