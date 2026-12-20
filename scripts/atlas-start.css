@@ -1,0 +1,30 @@
+#atlasStart[open] {
+ display:grid;place-items:center;position:fixed;inset:0;max-width:none;max-height:none;
+ width:100%;height:100%;border:0;background:#08111d;color:#ebf4ff;
+ padding:18px;box-shadow:none;border-radius:0;margin:0;
+}
+#atlasStart::backdrop {background:#08111d}
+#atlasStart .openingBox {width:min(100%,318px);text-align:center}
+#atlasStart .openingTitle {
+ display:flex;align-items:center;justify-content:center;gap:10px;
+ line-height:1.4;font-size:1.125rem;letter-spacing:-.02em;
+}
+#atlasStart .openingTitle svg {display:block;flex:none}
+#openingText {font-size:1rem;font-weight:400;color:#b8cfe1;line-height:1.55;margin:18px 0}
+#atlasStart .openingProgress {
+ height:4px;width:76%;border-radius:4px;background:#1b3348;overflow:hidden;margin-inline:auto;
+}
+#atlasStart .openingProgress::before {
+ content:'';display:block;height:100%;width:45%;background:#73ead3;
+ border-radius:4px;animation:atlasOpening 1.55s ease-in-out infinite alternate;
+}
+@keyframes atlasOpening { from {transform:translateX(0)} to {transform:translateX(122%)} }
+@media(prefers-reduced-motion:reduce) {
+ #atlasStart .openingProgress::before {animation:none;width:100%;background:#3c9289}
+}
+#atlasStart[data-failed] .openingProgress,#atlasStart #openingRetry[hidden] {display:none}
+#atlasStart #openingRetry {
+ display:block;float:none;width:auto;margin:16px auto 0;min-height:48px;min-width:144px;padding:8px 16px;
+ background:#73ead3;color:#062d32;font-weight:650;font-size:1rem;touch-action:manipulation;
+}
+#atlasStart #openingRetry:focus-visible {outline:2px solid white;outline-offset:4px}

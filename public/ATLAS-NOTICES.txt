@@ -1,0 +1,660 @@
+﻿뇌혈관 3D 아틀라스 v39 · 자료별 이용 조건
+3D Brain Atlas v39 · Data and licenses
+
+출처, 자료 식별자와 변경 내역은 오프라인에서도 읽을 수 있습니다. 아래에서 원자료와 사이트 오픈소스의 고지 전문을 확인하세요. 외부 링크는 인터넷 연결이 필요합니다.
+Credits, identifiers and descriptions of changes are available offline. Expand the data and website software notices below to read them in full. External links need an internet connection.
+
+각 항목의 조건은 해당 원자료와 그 변형본에 적용됩니다. 자료를 다시 배포할 때는 출처와 변경 내역, 적용되는 고지를 함께 보존하세요. 별도 허가가 필요한 제3자 자료의 이용 권한은 이용자가 확인해야 합니다.
+Each notice covers the corresponding material and adaptations. Retain applicable notices, attributions and changes on redistribution. Users must obtain any additional third-party permissions they need.
+
+CC BY 4.0 자료는 출처·저작자·이용 조건과 변경 사항을 표시해 상업적으로도 공유하거나 수정할 수 있습니다. 자료에 부여된 권리를 약관이나 기술 조치로 제한할 수 없습니다. 보증의 한계는 해당 약관 제5조를 참조하세요. 저자나 기관의 이름은 출처를 밝히기 위해 표시하며 이 앱에 대한 보증을 뜻하지 않습니다.
+CC BY 4.0 allows commercial sharing and adaptation with attribution, source and license information, and a record of changes. Keep the granted rights free of additional legal or technological restrictions. See Section 5 for the warranty disclaimer. Credits do not imply endorsement of this app.
+
+CC BY 4.0 약관
+CC BY 4.0 legal code  https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+————
+대뇌피질·뇌실·뇌간과 기본 소뇌
+Cortex, ventricles, brainstem and cerebellar overview · FreeSurfer
+
+The General Hospital Corporation (MGH) · FreeSurfer Software License Agreement v1.0
+
+수정본입니다. TemplateFlow의 fsaverage 피질 표면과 고랑 음영, Desikan–Killiany 2006 및 Destrieux 2009 구획을 분리하고 색을 입혔습니다. 이랑 강조 모드에서는 표면과 음영도 보정합니다. 중심곁소엽의 앞뒤 색 구분은 이랑 구획의 접점과 중심고랑 안쪽 끝을 기준으로 새로 계산했습니다. 중심앞·뒤이랑의 고랑 쪽 표지는 두 구획을 대조한 결과입니다. 신체 부위는 교육용 추정이며 조직학적·기능적 경계로 확정할 수 없습니다.
+Modified data. TemplateFlow fsaverage surfaces and sulcal depth were separated and recolored using Desikan–Killiany 2006 and Destrieux 2009 labels. Enhanced mode changes relief and shading. We computed the anterior and posterior paracentral colors from the gyral junction and the medial tip of the central sulcus. We compared the two parcellations to identify sulcal margins of the precentral and postcentral gyri. Body regions are teaching estimates. Histological and functional boundaries vary.
+
+MNE fsaverage 1.1에서 재배포한 aseg.mgz로 회백질·백질, 뇌실과 피질하 구조 등의 표면을 추출해 평활화했습니다. T1.mgz와 분할 영상을 참고해 뇌간 경계를 추정했습니다. FreeSurfer는 연구용이며 개별 환자에게 적용할 수 없습니다.
+The MNE fsaverage 1.1 redistribution supplied aseg.mgz for extracted and smoothed deep, ventricular and cerebellar surfaces. The brainstem divisions are estimated using the segmentation and T1.mgz. FreeSurfer is intended for research. Do not apply these data to individual patients.
+
+Fischl, Sereno, Tootell & Dale · TemplateFlow, O. Esteban · Desikan et al. · Destrieux et al. · Martinos Center for Biomedical Imaging
+
+TemplateFlow · fsaverage  https://github.com/templateflow/tpl-fsaverage/blob/93ff9dbf2779723572866d790a5dba00d8561861/README.md#license
+
+Desikan 2006  https://github.com/templateflow/tpl-fsaverage/blob/93ff9dbf2779723572866d790a5dba00d8561861/docs/atlases/Desikan2006.md
+
+Destrieux 2009  https://github.com/templateflow/tpl-fsaverage/blob/93ff9dbf2779723572866d790a5dba00d8561861/docs/atlases/Destrieux2009.md
+
+MNE · fsaverage 1.1  https://github.com/mne-tools/mne-data/releases/tag/fsaverage-1.1
+
+MNE · BSD 3-Clause  https://github.com/mne-tools/mne-data/blob/fsaverage-1.1/LICENSE
+
+FreeSurfer · LICENSE  https://github.com/templateflow/tpl-fsaverage/blob/93ff9dbf2779723572866d790a5dba00d8561861/LICENSE
+
+FreeSurfer 필수 고지 및 약관 전문
+FreeSurfer notice and full agreement
+
+SPDX-License-Identifier: LicenseRef-FreeSurfer
+
+All or portions of this licensed product (such portions are the "Software") have been
+obtained under license from The General Hospital Corporation "MGH" and are subject to
+the following terms and conditions:
+
+         FreeSurfer Software License Agreement ("Agreement")
+                    Version 1.0 (February 2011)
+
+This Agreement covers contributions to and downloads from the
+FreeSurfer project ("FreeSurfer") maintained by The General Hospital
+Corporation, Boston MA, USA ("MGH"). Part A of this Agreement applies to
+contributions of software and/or data to FreeSurfer (including making
+revisions of or additions to code and/or data already in FreeSurfer). Part
+B of this Agreement applies to downloads of software and/or data from
+FreeSurfer. Part C of this Agreement applies to all transactions with
+FreeSurfer. If you distribute Software (as defined below) downloaded from
+FreeSurfer, all of the paragraphs of Part B of this Agreement must be
+included with and apply to such Software.
+
+Your contribution of software and/or data to FreeSurfer (including prior
+to the date of the first publication of this Agreement, each a
+"Contribution") and/or downloading, copying, modifying, displaying,
+distributing or use of any software and/or data from FreeSurfer
+(collectively, the "Software") constitutes acceptance of all of the
+terms and conditions of this Agreement. If you do not agree to such
+terms and conditions, you have no right to contribute your
+Contribution, or to download, copy, modify, display, distribute or use
+the Software.
+
+PART A. CONTRIBUTION AGREEMENT - License to MGH with Right to Sublicense
+("Contribution Agreement").
+
+1. As used in this Contribution Agreement, "you" means the individual
+   contributing the Contribution to FreeSurfer and the institution or
+   entity which employs or is otherwise affiliated with such
+   individual in connection with such Contribution.
+
+2. This Contribution Agreement applies to all Contributions made to
+   FreeSurfer, including without limitation Contributions made prior to
+   the date of first publication of this Agreement. If at any time you
+   make a Contribution to FreeSurfer, you represent that (i) you are
+   legally authorized and entitled to make such Contribution and to
+   grant all licenses granted in this Contribution Agreement with
+   respect to such Contribution; (ii) if your Contribution includes
+   any patient data, all such data is de-identified in accordance with
+   U.S. confidentiality and security laws and requirements, including
+   but not limited to the Health Insurance Portability and
+   Accountability Act (HIPAA) and its regulations, and your disclosure
+   of such data for the purposes contemplated by this Agreement is
+   properly authorized and in compliance with all applicable laws and
+   regulations; and (iii) you have preserved in the Contribution all
+   applicable attributions, copyright notices and licenses for any
+   third party software or data included in the Contribution.
+
+3. Except for the licenses granted in this Agreement, you reserve all
+   right, title and interest in your Contribution.
+
+4. You hereby grant to MGH, with the right to sublicense, a
+   perpetual, worldwide, non-exclusive, no charge, royalty-free,
+   irrevocable license to use, reproduce, make derivative works of,
+   display and distribute the Contribution. If your Contribution is
+   protected by patent, you hereby grant to MGH, with the right to
+   sublicense, a perpetual, worldwide, non-exclusive, no-charge,
+   royalty-free, irrevocable license under your interest in patent
+   rights covering the Contribution, to make, have made, use, sell and
+   otherwise transfer your Contribution, alone or in combination with
+   any other code.
+
+5. You acknowledge and agree that MGH may incorporate your
+   Contribution into FreeSurfer and may make FreeSurfer available to members
+   of the public on an open source basis under terms substantially in
+   accordance with the Software License set forth in Part B of this
+   Agreement. You further acknowledge and agree that MGH shall
+   have no liability arising in connection with claims resulting from
+   your breach of any of the terms of this Agreement.
+
+6. YOU WARRANT THAT TO THE BEST OF YOUR KNOWLEDGE YOUR CONTRIBUTION
+   DOES NOT CONTAIN ANY CODE THAT REQURES OR PRESCRIBES AN "OPEN
+   SOURCE LICENSE" FOR DERIVATIVE WORKS (by way of non-limiting
+   example, the GNU General Public License or other so-called
+   "reciprocal" license that requires any derived work to be licensed
+   under the GNU General Public License or other "open source
+   license").
+
+PART B. DOWNLOADING AGREEMENT - License from MGH with Right to Sublicense
+("Software License").
+
+1. As used in this Software License, "you" means the individual
+   downloading and/or using, reproducing, modifying, displaying and/or
+   distributing the Software and the institution or entity which
+   employs or is otherwise affiliated with such individual in
+   connection therewith. The General Hospital Corporation ("MGH")
+   hereby grants you, with right to sublicense, with
+   respect to MGH's rights in the software, and data, if any,
+   which is the subject of this Software License (collectively, the
+   "Software"), a royalty-free, non-exclusive license to use,
+   reproduce, make derivative works of, display and distribute the
+   Software, provided that:
+
+(a) you accept and adhere to all of the terms and conditions of this
+Software License;
+
+(b) in connection with any copy of or sublicense of all or any portion
+of the Software, all of the terms and conditions in this Software
+License shall appear in and shall apply to such copy and such
+sublicense, including without limitation all source and executable
+forms and on any user documentation, prefaced with the following
+words: "All or portions of this licensed product (such portions are
+the "Software") have been obtained under license from The General Hospital
+Corporation "MGH" and are subject to the following terms and
+conditions:"
+
+(c) you preserve and maintain all applicable attributions, copyright
+notices and licenses included in or applicable to the Software;
+
+(d) modified versions of the Software must be clearly identified and
+marked as such, and must not be misrepresented as being the original
+Software; and
+
+(e) you consider making, but are under no obligation to make, the
+source code of any of your modifications to the Software freely
+available to others on an open source basis.
+
+2. The license granted in this Software License includes without
+   limitation the right to (i) incorporate the Software into
+   proprietary programs (subject to any restrictions applicable to
+   such programs), (ii) add your own copyright statement to your
+   modifications of the Software, and (iii) provide additional or
+   different license terms and conditions in your sublicenses of
+   modifications of the Software; provided that in each case your use,
+   reproduction or distribution of such modifications otherwise
+   complies with the conditions stated in this Software License.
+
+3. This Software License does not grant any rights with respect to
+   third party software, except those rights that MGH has been
+   authorized by a third party to grant to you, and accordingly you
+   are solely responsible for (i) obtaining any permissions from third
+   parties that you need to use, reproduce, make derivative works of,
+   display and distribute the Software, and (ii) informing your
+   sublicensees, including without limitation your end-users, of their
+   obligations to secure any such required permissions.
+
+4. The Software has been designed for research purposes only and has
+   not been reviewed or approved by the Food and Drug Administration
+   or by any other agency. YOU ACKNOWLEDGE AND AGREE THAT CLINICAL
+   APPLICATIONS ARE NEITHER RECOMMENDED NOR ADVISED. Any
+   commercialization of the Software is at the sole risk of the party
+   or parties engaged in such commercialization. You further agree to
+   use, reproduce, make derivative works of, display and distribute
+   the Software in compliance with all applicable governmental laws,
+   regulations and orders, including without limitation those relating
+   to export and import control.
+
+5. The Software is provided "AS IS" and neither MGH nor any
+   contributor to the software (each a "Contributor") shall have any
+   obligation to provide maintenance, support, updates, enhancements
+   or modifications thereto. MGH AND ALL CONTRIBUTORS SPECIFICALLY
+   DISCLAIM ALL EXPRESS AND IMPLIED WARRANTIES OF ANY KIND INCLUDING,
+   BUT NOT LIMITED TO, ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR
+   A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL
+   MGH OR ANY CONTRIBUTOR BE LIABLE TO ANY PARTY FOR DIRECT,
+   INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES
+   HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY ARISING IN ANY WAY
+   RELATED TO THE SOFTWARE, EVEN IF MGH OR ANY CONTRIBUTOR HAS
+   BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. TO THE MAXIMUM
+   EXTENT NOT PROHIBITED BY LAW OR REGULATION, YOU FURTHER ASSUME ALL
+   LIABILITY FOR YOUR USE, REPRODUCTION, MAKING OF DERIVATIVE WORKS,
+   DISPLAY, LICENSE OR DISTRIBUTION OF THE SOFTWARE AND AGREE TO
+   INDEMNIFY AND HOLD HARMLESS MGH AND ALL CONTRIBUTORS FROM AND
+   AGAINST ANY AND ALL CLAIMS, SUITS, ACTIONS, DEMANDS AND JUDGMENTS
+   ARISING THEREFROM.
+
+6. None of the names, logos or trademarks of MGH or any of
+   MGH's affiliates or any of the Contributors, or any funding
+   agency, may be used to endorse or promote products produced in
+   whole or in part by operation of the Software or derived from or
+   based on the Software without specific prior written permission
+   from the applicable party.
+
+7. Any use, reproduction or distribution of the Software which is not
+   in accordance with this Software License shall automatically revoke
+   all rights granted to you under this Software License and render
+   Paragraphs 1 and 2 of this Software License null and void.
+
+8. This Software License does not grant any rights in or to any
+   intellectual property owned by MGH or any Contributor except
+   those rights expressly granted hereunder.
+
+PART C. MISCELLANEOUS
+
+This Agreement shall be governed by and construed in accordance with
+the laws of The Commonwealth of Massachusetts without regard to
+principles of conflicts of law. This Agreement shall supercede and
+replace any license terms that you may have agreed to previously with
+respect to FreeSurfer.
+
+MNE 데이터 저장소 고지 · BSD 3-Clause
+MNE data repository · BSD 3-Clause
+
+BSD 3-Clause License
+
+Copyright (c) 2026, MNE tools for MEG and EEG data analysis
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+————
+기저핵과 주변 구조
+Basal ganglia and adjacent structures · NextBrain
+
+UCL NextBrain · 3dAtlas.zip · CC0 1.0
+
+DOI 10.5522/04/24243835.v1
+
+시상에 사용한 조직학 지도의 최대확률 분할에서 미상핵 세 부분, 피각, 창백핵 내·외절, 복측창백핵, 측좌핵 중심부, 흑질 두 부분, 복측피개영역, 시상하부 일부와 유두핵군을 추출했습니다. 미세한 고립 조각을 걸러내고 작은 구조는 복셀을 나눠 계산했습니다. 표면을 단순화하고 평활화·채색했으며 한 반구를 대칭 복제했습니다. 연구진은 아래 시상 항목에 표기했습니다.
+We used the same maximum-probability histological atlas as for the thalamus. The model includes the three caudate regions, putamen, external and internal pallidum, ventral pallidum, accumbens core, two nigral divisions, VTA, selected hypothalamic regions and mammillary nuclei. Small islands were filtered and voxel cells were subdivided for selected small structures. Surfaces were simplified, smoothed, recolored and mirrored from one hemisphere. Credits are in the thalamus section below.
+
+원자료 단면에는 한쪽 반구의 표지 38개를 담았습니다. 3D 표면을 만들 때 생략한 작은 조각도 단면에는 남아 있습니다.
+The source slices show 38 labels from one hemisphere, including small components omitted from the 3D surfaces.
+
+별도 측좌핵 비교 화면에 사용한 양측 MRI 영역은 MNE를 통해 배포한 FreeSurfer fsaverage의 aseg.mgz에서 26·58번을 각각 추출하고 평활화·채색했습니다. 위 FreeSurfer 및 MNE 고지가 적용됩니다. 두 지도의 경계는 직접 일치하지 않습니다.
+The separate bilateral MRI comparison uses FreeSurfer fsaverage distributed via MNE. Labels 26 and 58 in aseg.mgz were independently extracted, smoothed and recolored. The FreeSurfer and MNE notices above apply. The two atlases differ in coverage and alignment.
+
+UCL · NextBrain  https://github-pages.ucl.ac.uk/NextBrain/
+
+UCL · v1  https://doi.org/10.5522/04/24243835.v1
+
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+FreeSurfer · labels  https://surfer.nmr.mgh.harvard.edu/fswiki/LabelsClutsAnnotationFiles
+
+————
+소뇌 소엽·충부·수질체와 심부핵
+Cerebellar lobules, vermis, white matter and nuclei
+
+Midnight Scan Club · OpenNeuro ds000224 v1.0.4 · CC0 1.0
+
+Evan M. Gordon, Timothy O. Laumann, Adrian W. Gilmore, Dillan J. Newbold, Deanna J. Greene, Jeffrey J. Berg, Mario Ortega, Catherine Hoyt-Drazen, Caterina Gratton, Haoxin Sun, Jacqueline M. Hampton, Rebecca S. Coalson, Annie Nguyen, Kathleen B. McDermott, Joshua S. Shimony, Abraham Z. Snyder, Bradley L. Schlaggar, Steven E. Petersen, Steven M. Nelson, Nico U.F. Dosenbach
+
+DOI 10.18112/openneuro.ds000224.v1.0.4 · sub-MSC01 / ses-struct01 / run-01 / T1w
+
+This data was obtained from the OpenNeuro database. Its accession number is ds000224.
+
+Gordon EM et al. Precision Functional Mapping of Individual Human Brains. Neuron (2017). 
+DOI 10.1016/j.neuron.2017.07.011  https://doi.org/10.1016/j.neuron.2017.07.011
+
+개인 1명의 T1 강조 MRI를 0.8 mm에서 1 mm 등방성 격자로 재표본화했습니다. 소뇌가 포함된 영역을 잘라 명암을 조정하고 분할 내부의 신호만 단면에 표시합니다.
+One T1-weighted scan was resampled from approximately 0.8 mm onto a 1 mm isotropic grid, cropped and intensity scaled. Only signal within the predicted cerebellar regions is shown.
+
+CerebNet Checkpoints v1.0.0 · CC BY 4.0
+
+David Kügler, Jenny Faber, Emad Bahrami-Rad & Martin Reuter · Zenodo · DOI 10.5281/zenodo.10390742
+
+Faber J et al. CerebNet. NeuroImage (2022). 
+DOI 10.1016/j.neuroimage.2022.119703  https://doi.org/10.1016/j.neuroimage.2022.119703
+
+FastSurfer v2.4.2의 CerebNet 모델로 세 방향의 예측을 합쳐 27개 표지를 생성했습니다. 3D 표면은 이 표지들의 경계를 함께 계산한 뒤 평활화·단순화하고 색을 입혔습니다. 작은 분리 조각도 보존했습니다. 이 앱에서 계산한 자동 분할이며 연구진이 직접 확인한 정답 지도가 아닙니다. 모델 가중치와 학습 코드는 배포하지 않습니다.
+The three viewing planes were combined with CerebNet from FastSurfer v2.4.2. We reconstructed shared interfaces for the 27 predicted labels, smoothed, simplified and recolored the surfaces, and retained isolated components. These are our automatic estimates without manual validation by the authors. No checkpoint or training code is distributed.
+
+심부핵 네 종류는 별도 NextBrain 지도의 한쪽을 대칭 복제했습니다. 소엽 MRI와 정합하지 않았습니다.
+Four deep nuclei use a separate mirrored NextBrain hemisphere and are not registered to this MRI. UCL NextBrain · CC0 · DOI 10.5522/04/24243835.v1
+
+MSC · MRI  https://doi.org/10.18112/openneuro.ds000224.v1.0.4
+
+MSC · CC0  https://github.com/OpenNeuroDatasets/ds000224/blob/1.0.4/dataset_description.json
+
+CerebNet · Zenodo  https://doi.org/10.5281/zenodo.10390742
+
+27 labels  https://github.com/Deep-MI/FastSurfer/blob/v2.4.2/CerebNet/config/CerebNet_ColorLUT.tsv
+
+Faber et al.  https://pubmed.ncbi.nlm.nih.gov/36349595/
+
+FastSurfer · Apache 2.0  https://github.com/Deep-MI/FastSurfer/blob/v2.4.2/LICENSE
+
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+NextBrain  https://doi.org/10.5522/04/24243835.v1
+
+————
+시상과 인접 구조
+Thalamus and adjacent structures · NextBrain
+
+UCL NextBrain · Figshare v1 (2023) · CC0 1.0
+
+시상과 인접 구조
+Thalamus and adjacent structures DOI 10.5522/04/24243835.v1
+
+Eugenio Iglesias Gonzalez, Adria Casamitjana, Alessia Atzeni, Benjamin Billot, David Thomas, Emily Blackburn, James Hughes, Juri Althonayan, Loic Peter, Matteo Mancini, Nellie Robinson, Peter Schmidt, Shauna Crampsie
+
+3dAtlas.zip의 최대확률 지도에서 62개 라벨을 추출했습니다. 단면에는 선택한 라벨의 1,861,077개 복셀을 모두 표시합니다. 3D는 작은 고립 조각 8,531개 복셀을 제외하고 인접 구획의 경계를 함께 만들었습니다. 표면의 평활화·단순화와 부피 보정, 색상 변경, 단면 자르기, 한쪽 반구의 대칭 복제 및 다른 구조와의 근사 배치를 적용했습니다. 작은 점처럼 보이는 분할 조각은 별도의 핵을 뜻하지 않습니다.
+62 labels from the maximum-probability volume in 3dAtlas.zip. Cropped slices retain all 1,861,077 voxels in the selected labels. The 3D model excludes 8,531 voxels in small islands. Processing included shared boundary reconstruction, smoothing, simplification, volume correction, recoloring, mirroring one hemisphere and approximate alignment. Small detached fragments do not represent separate nuclei.
+
+UCL · data  https://doi.org/10.5522/04/24243835.v1
+
+Figshare · CC0  https://api.figshare.com/v2/oai?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:figshare.com:article/24243835
+
+Casamitjana et al. (2025)  https://doi.org/10.1038/s41586-025-09708-2
+
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+————
+외측슬상체 M·P
+Lateral geniculate nucleus M/P · MRI
+
+Christa Müller-Axt & Cornelius Eichner (2020) · OSF · CC BY 4.0
+
+외측슬상체 자료
+LGN repository DOI 10.17605/OSF.IO/TQAYF
+
+0.4 mm 확률 지도
+0.4 mm probability maps OSF · tj7ys
+
+Data Repository: Mapping the Human Lateral Geniculate Nucleus and its Cytoarchitectonic Subdivisions Using Quantitative MRI
+
+Müller-Axt 등은 27명의 정량 MRI를 분석했습니다. 대세포부(M, 큰세포 구획)와 소세포부(P, 작은세포 구획)가 모델에서 명확히 구분되지 않았던 좌측 13건과 우측 9건에는 연구진이 P 대 M의 부피 비율을 80 대 20으로 가정했습니다. 이 경우를 포함한 결합 지도(Subdivisions_Combined)를 사용합니다.
+Müller-Axt and colleagues analyzed quantitative MRI from 27 participants. For 13 left and 9 right LGNs where the model could not clearly separate the magnocellular (M) and parvocellular (P) subdivisions, the researchers assumed an 80 to 20 volume ratio of P to M. We use the combined maps (Subdivisions_Combined), which include these cases.
+
+좌우 0.4 mm 지도에서 각 칸의 M·P 중 큰 값을 택했습니다. 두 구획의 경계를 함께 계산하고 표면을 평활화했습니다. 평활화에 따른 부피 감소를 줄인 뒤 단순화하고 채색했습니다. 작은 고립 영역도 보존했습니다. 좌측과 우측 외측슬상체 사이의 거리는 비교를 위해 줄였습니다. 단면은 잘라서 16비트로 변환하고 재채색했습니다. NextBrain과 정합하지 않았습니다.
+On each side, the larger M or P value in the 0.4 mm maps determined the label at each cell. We reconstructed their shared boundary, smoothed the surfaces, compensated for volume loss, then simplified and colored them. Small isolated regions are retained. The separation between sides is shortened for comparison. Slices are cropped, quantized to 16 bits and recolored. The maps are independent of NextBrain.
+
+OSF · data  https://doi.org/10.17605/OSF.IO/TQAYF
+
+MRI · 0.4 mm  https://osf.io/tj7ys/
+
+DataCite · LGN  https://api.datacite.org/dois/10.17605/OSF.IO/TQAYF
+
+Müller-Axt et al. (2021)  https://doi.org/10.1016/j.neuroimage.2021.118559
+
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+————
+용어·혈관·문헌·도구
+Names, vessels, references and tools
+
+기본값은 한국어 임상 용어입니다. ‘풀이 이름’은 영어 이름과 위치·모양을 바탕으로 이 모형에 짧게 붙인 설명입니다. 표준 번역이나 학회의 공식 표기는 아닙니다.
+Clinical Korean is the default. Descriptive labels are original Korean cues based on English names, location and shape. They are not official translations.
+
+FIPAT는 개별 해부학 용어를 공공 영역에 두고, 용어집 전체에는 CC BY-ND 4.0을 적용합니다. 명칭 대조에 개별 용어를 참고했습니다. 용어집의 표, 배열이나 번역본은 싣지 않았습니다.
+FIPAT places individual terms in the public domain and publishes the full terminology under CC BY-ND 4.0. We consulted individual terms for naming. We do not distribute the publication, its tables, arrangement or translations.
+
+FIPAT. Terminologia Anatomica. 2nd ed. Federative International Programme for Anatomical Terminology, 2019. Parts IV–V.
+
+혈관은 모식도입니다. 외부 논문과 사진의 이용 조건은 해당 사이트에서 확인하세요. 제작 중 표면 단순화에 meshoptimizer를 썼습니다.
+The vessels are schematics. Linked publications and photographs retain their own terms. The build used meshoptimizer to simplify surfaces.
+
+IFAA · FIPAT  https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa-terminologies/
+
+TA2 · IV  https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-4.pdf
+
+TA2 · V  https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf
+
+meshoptimizer 0.23  https://github.com/zeux/meshoptimizer/tree/v0.23
+
+MIT · v0.23  https://github.com/zeux/meshoptimizer/blob/v0.23/LICENSE.md
+
+meshoptimizer · MIT
+
+MIT License
+
+Copyright (c) 2016-2025 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+————
+림프관과 글림프계
+Lymphatics and glymphatic model
+
+연구에서 보고한 부위와 이동 양상을 참고해 자체 혈관 좌표에 새로 그린 교육용 모식도입니다. 아래 논문의 도판, 원영상, 표면 좌표를 복제하지 않았습니다. 실선은 조직 확인 부위, 녹색 점선은 영상 기반 추정, 하늘색은 추적자 이동 예시, 주황 점선은 가설입니다. 두께·위치·개수·속도는 실측값이 아닙니다.
+Original schematic drawn from reported locations and tracer behavior using the atlas vessel coordinates. No article figures, source scans or surface coordinates copied. Solid green marks regions sampled histologically, dashed green imaging inferences, cyan illustrates tracer progression and dashed amber indicates hypotheses. Geometry and speed are illustrative.
+
+Absinta M et al. · eLife 2017 · CC0 1.0
+
+DOI 10.7554/eLife.29738  https://doi.org/10.7554/eLife.29738
+
+Vera Quesada CL et al. · Front Cell Dev Biol 2023 · CC BY 4.0
+
+DOI 10.3389/fcell.2023.1228344  https://doi.org/10.3389/fcell.2023.1228344
+
+Jacob L et al. · J Exp Med 2022 · CC BY 4.0
+
+DOI 10.1084/jem.20220035  https://doi.org/10.1084/jem.20220035
+
+Albayram MS et al. · Nat Commun 2022 · CC BY 4.0
+
+DOI 10.1038/s41467-021-27887-0  https://doi.org/10.1038/s41467-021-27887-0
+
+Eide PK & Ringstad G · Nat Commun 2024 · CC BY 4.0
+
+DOI 10.1038/s41467-024-46329-1  https://doi.org/10.1038/s41467-024-46329-1
+
+Hladky SB & Barrand MA · Fluids Barriers CNS 2022 · CC BY 4.0
+
+DOI 10.1186/s12987-021-00282-z  https://doi.org/10.1186/s12987-021-00282-z
+
+Ringstad G & Eide PK · Cell Mol Life Sci 2024 · CC BY 4.0
+
+DOI 10.1007/s00018-024-05141-2  https://doi.org/10.1007/s00018-024-05141-2
+
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+
+————
+사이트 오픈소스 고지
+Open-source software notices
+
+사이트의 브라우저·서버 코드와 빌드에 포함되는 런타임별 저작권 및 사용 허가입니다. 독립 HTML은 사이트 서버 없이도 열립니다.
+Copyright and permission notices for the hosted browser and server bundles, including build runtimes. The standalone HTML works independently.
+
+react 19.2.6 · react-dom 19.2.6 · react-server-dom-webpack 19.2.6 · scheduler 0.27.0 · MIT
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+LICENSE · react  https://github.com/facebook/react/blob/main/LICENSE
+
+vinext 1.0.0-beta.5 · MIT
+
+MIT License
+
+Copyright (c) 2026 Cloudflare, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+LICENSE · vinext  https://github.com/cloudflare/vinext/blob/main/LICENSE
+
+@vitejs/plugin-rsc 0.5.26 · MIT
+
+MIT License
+
+Copyright (c) 2019-present, Yuxi (Evan) You and Vite contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+LICENSE · @vitejs/plugin-rsc  https://github.com/vitejs/vite-plugin-react/blob/main/LICENSE
+
+vite 8.0.13 · MIT
+
+# Vite core license
+Vite is released under the MIT license:
+
+MIT License
+
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+LICENSE · vite  https://github.com/vitejs/vite/blob/main/packages/vite/LICENSE.md
+
+rolldown 1.0.1 · MIT
+
+MIT License
+
+Copyright (c) 2024-present VoidZero Inc. & Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+end of terms and conditions
+
+The licenses of externally maintained libraries from which parts of the Software is derived are listed [here](https://github.com/rolldown/rolldown/blob/main/THIRD-PARTY-LICENSE).
+
+LICENSE · rolldown  https://github.com/rolldown/rolldown/blob/main/LICENSE
+
+@cloudflare/vite-plugin 1.37.1 · MIT
+
+Copyright (c) 2020 Cloudflare, Inc. <wrangler@cloudflare.com>
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+LICENSE · @cloudflare/vite-plugin  https://github.com/cloudflare/workers-sdk/blob/main/LICENSE-MIT

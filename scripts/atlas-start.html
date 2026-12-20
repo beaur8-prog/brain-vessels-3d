@@ -1,0 +1,45 @@
+<dialog id="atlasStart" aria-labelledby="openingTitle" aria-describedby="openingText">
+ <div class="openingBox">
+  <div class="openingTitle"><span aria-hidden="true"><!-- atlas-mark --></span><strong id="openingTitle">뇌혈관 3D 아틀라스</strong></div>
+  <p id="openingText" role="status">3D 모형을 불러오는 중입니다.</p>
+  <div class="openingProgress" aria-hidden="true"></div>
+  <button type="button" hidden id="openingRetry">다시 시도</button>
+ </div>
+</dialog>
+<noscript><p style="padding:1rem">3D 모형을 보려면 자바스크립트를 켜세요. <span lang="en">Enable JavaScript to view the 3D atlas.</span></p></noscript>
+<script>
+(()=>{
+ const modal=document.getElementById('atlasStart'), heading=document.getElementById('openingTitle');
+ const message=document.getElementById('openingText'),retry=document.getElementById('openingRetry');
+ let english=false,failed=false,done=false;
+ try{english=localStorage.getItem('atlas-language')==='en'}catch{}
+ if(english){modal.lang='en';heading.textContent='3D Brain Atlas';message.textContent='Loading the 3D model.';retry.textContent='Try again'}
+ retry.onclick=()=>location.reload();
+ if(typeof modal.showModal==='function'){modal.addEventListener('cancel',e=>e.preventDefault());modal.showModal()}
+ else modal.setAttribute('open','');
+ const wait=setTimeout(()=>{
+  if(done||failed)return;
+  message.textContent=english?'The model is still loading. Check your connection or try again.':'계속 불러오는 중입니다. 연결 상태를 확인하거나 다시 시도해 주세요.';
+  retry.hidden=false
+ },15000);
+ function fail(e){
+  if(done||failed||(e&&e.target!==window&&!e.target?.hasAttribute?.('data-atlas-file')))return;
+  failed=true;clearTimeout(wait);
+  message.textContent=english?'The 3D model could not be opened. Check your connection and try again.':'3D 모형을 열지 못했습니다. 연결 상태를 확인한 뒤 다시 시도해 주세요.';
+  modal.setAttribute('data-failed','');
+  retry.hidden=false;retry.focus({preventScroll:true})
+ }
+ window.addEventListener('error',fail,true);
+ modal.finishAtlas=()=>{
+  if(failed||!modal.hasAttribute('data-ready')){fail();return false}
+  clearTimeout(wait);
+  requestAnimationFrame(()=>{
+   if(failed)return;
+   done=true;window.removeEventListener('error',fail,true);
+   if(typeof modal.close==='function')modal.close();
+   modal.remove()
+  });
+  return true
+ };
+})();
+</script>

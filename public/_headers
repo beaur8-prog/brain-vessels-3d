@@ -1,0 +1,7 @@
+# The content hash in each atlas file name changes with its contents.
+/atlas-shapes-*
+  Cache-Control: public, max-age=2592000, immutable
+
+# Preserve the framework's original static asset cache rule.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
